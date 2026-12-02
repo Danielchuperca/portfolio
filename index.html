@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="es" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel Ioan Ciuperciuc | Desarrollador Multiplataforma &amp; Máster en IA y Big Data</title>
+    <meta name="description" content="Portafolio web y currículum interactivo de Daniel Ioan Ciuperciuc. Desarrollador Multiplataforma (DAM) y estudiante de Máster en IA y Big Data en Zaragoza.">
+
+    <!-- Fuentes Google: Plus Jakarta Sans, Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Configuración de Tailwind CSS -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        darkbg: '#09090B',
+                        darkcard: '#111114',
+                        darkborder: 'rgba(255,255,255,0.08)',
+                        electric: '#3B82F6',
+                        cyanaccent: '#06B6D4',
+                        sportgreen: '#10B981',
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Estilos personalizados y Versión CV Imprimible (@media print) -->
+    <style>
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #09090B;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #27272A;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #3B82F6;
+        }
+
+        .bento-card {
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        .bento-card:hover {
+            transform: translateY(-4px);
+        }
+        .dark .bento-card:hover {
+            border-color: rgba(59, 130, 246, 0.45);
+            box-shadow: 0 14px 34px -10px rgba(59, 130, 246, 0.16);
+        }
+        html:not(.dark) .bento-card:hover {
+            border-color: rgba(59, 130, 246, 0.5);
+            box-shadow: 0 14px 34px -10px rgba(59, 130, 246, 0.12);
+        }
+        .dark .sport-card:hover {
+            border-color: rgba(16, 185, 129, 0.45);
+            box-shadow: 0 14px 34px -10px rgba(16, 185, 129, 0.15);
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .bg-grid-pattern {
+            background-size: 40px 40px;
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+        }
+        html:not(.dark) .bg-grid-pattern {
+            background-image: 
+                linear-gradient(to right, rgba(0, 0, 0, 0.035) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(0, 0, 0, 0.035) 1px, transparent 1px);
+        }
+
+        /* ==========================================================================
+           ESTILOS DE IMPRESIÓN (@media print) PARA EXPORTAR CV LIMPIO EN PDF
+           ========================================================================== */
+        @media print {
+            @page {
+                margin: 1cm;
+                size: A4;
+            }
+            body {
+                background: #ffffff !important;
+                color: #111827 !important;
+                font-size: 10.5pt !important;
+            }
+            .no-print, header, footer, #toast-container, #detail-modal, .bg-glow {
+                display: none !important;
+            }
+            .print-only {
+                display: block !important;
+            }
+            main {
+                padding-top: 0 !important;
+                padding-bottom: 0 !important;
+            }
+            section {
+                padding-top: 0.5rem !important;
+                padding-bottom: 0.5rem !important;
+                margin-top: 0.5rem !important;
+                page-break-inside: avoid;
+            }
+            .bento-card {
+                background: #ffffff !important;
+                border: 1px solid #d1d5db !important;
+                box-shadow: none !important;
+                transform: none !important;
+                color: #111827 !important;
+                padding: 0.85rem !important;
+            }
+            h1, h2, h3, h4, p, span, li, strong {
+                color: #111827 !important;
+            }
+            .text-electric, .text-cyanaccent, .text-sportgreen {
+                color: #1d4ed8 !important;
+            }
+            .reveal {
+                opacity: 1 !important;
+                transform: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-zinc-50 text-zinc-900 dark:bg-darkbg dark:text-zinc-100 font-sans antialiased selection:bg-electric selection:text-white transition-colors duration-300 relative overflow-x-hidden">
+
+    <!-- ==========================================================================
+         CONFIGURACIÓN DE PERFIL (EDITA AQUÍ TU ENLACE DE LINKEDIN O GITHUB SI QUIERES)
+         ========================================================================== -->
+    <script>
+        const PROFILE_CONFIG = {
+            fullName: "Daniel Ioan Ciuperciuc",
+            shortName: "Daniel Ciuperciuc",
+            location: "Zaragoza, España",
+            phone: "641 944 020",
+            phoneRaw: "34641944020",
+            email: "ciuperciucd51@gmail.com",
+            linkedinUrl: "https://www.linkedin.com/in/daniel-ciuperciuc-97139b396/", // <-- Pega aquí la URL exacta de tu perfil de LinkedIn
+            githubUrl: "https://github.com" // <-- Opcional: pega aquí tu URL de GitHub
+        };
+    </script>
+
+    <!-- Luces ambientales de fondo -->
+    <div class="bg-glow fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div class="absolute -top-40 -left-40 w-[28rem] h-[28rem] bg-electric/15 rounded-full blur-[130px] animate-pulse-slow"></div>
+        <div class="absolute top-1/3 -right-40 w-[26rem] h-[26rem] bg-cyanaccent/10 rounded-full blur-[130px] animate-pulse-slow" style="animation-delay: 2s;"></div>
+        <div class="absolute bottom-10 left-1/4 w-[24rem] h-[24rem] bg-sportgreen/10 rounded-full blur-[130px] animate-pulse-slow" style="animation-delay: 3.5s;"></div>
+        <div class="absolute inset-0 bg-grid-pattern"></div>
+    </div>
+
+    <!-- ==========================================================================
+         1. NAVBAR FIJA Y MINIMALISTA
+         ========================================================================== -->
+    <header class="fixed top-0 left-0 right-0 z-40 border-b border-zinc-200/80 dark:border-white/[0.08] bg-white/80 dark:bg-darkbg/80 backdrop-blur-md transition-colors">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <!-- Marca Personal -->
+            <a href="#inicio" class="flex items-center gap-2.5 group">
+                <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-electric to-cyanaccent flex items-center justify-center text-white font-mono font-bold text-xs shadow-md shadow-electric/20 group-hover:scale-105 transition-transform">
+                    DIC
+                </div>
+                <span class="font-display font-bold text-base tracking-tight">
+                    Daniel<span class="text-electric">.dev</span>
+                </span>
+            </a>
+
+            <!-- Enlaces Desktop -->
+            <nav class="hidden md:flex items-center gap-1 text-sm font-medium text-zinc-600 dark:text-zinc-400">
+                <a href="#formacion" class="px-3 py-2 rounded-lg hover:text-zinc-900 dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-white/[0.05] transition-colors">Formación</a>
+                <a href="#experiencia" class="px-3 py-2 rounded-lg hover:text-zinc-900 dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-white/[0.05] transition-colors">Experiencia</a>
+                <a href="#stack" class="px-3 py-2 rounded-lg hover:text-zinc-900 dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-white/[0.05] transition-colors">Habilidades</a>
+                <a href="#estilo-vida" class="px-3 py-2 rounded-lg hover:text-zinc-900 dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-white/[0.05] transition-colors">Deporte &amp; Vida</a>
+                <a href="#contacto" class="px-3 py-2 rounded-lg hover:text-zinc-900 dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-white/[0.05] transition-colors">Contacto</a>
+            </nav>
+
+            <!-- Acciones -->
+            <div class="flex items-center gap-2">
+                <!-- Botón Imprimir / Descargar CV -->
+                <button onclick="window.print()" title="Descargar o Imprimir CV en PDF" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-mono font-medium border border-zinc-200 dark:border-white/[0.08] bg-zinc-100/80 dark:bg-darkcard hover:border-electric/50 text-zinc-700 dark:text-zinc-300 transition-all">
+                    <i data-lucide="printer" class="w-3.5 h-3.5 text-electric"></i>
+                    <span class="hidden sm:inline">Descargar / Imprimir CV</span>
+                    <span class="sm:hidden">PDF</span>
+                </button>
+
+                <!-- Interruptor Dark / Light Mode -->
+                <button id="theme-toggle" aria-label="Alternar tema claro u oscuro" class="p-2.5 rounded-xl border border-zinc-200 dark:border-white/[0.08] bg-zinc-100/80 dark:bg-darkcard hover:border-electric/50 text-zinc-700 dark:text-zinc-300 transition-all">
+                    <i data-lucide="sun" class="w-4 h-4 hidden dark:block text-amber-400"></i>
+                    <i data-lucide="moon" class="w-4 h-4 block dark:hidden text-zinc-700"></i>
+                </button>
+
+                <!-- Botón Contactar -->
+                <a href="#contacto" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-semibold bg-electric hover:bg-blue-600 text-white shadow-lg shadow-electric/25 transition-all">
+                    <span>Contactar</span>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </a>
+
+                <!-- Menú Móvil -->
+                <button id="mobile-menu-btn" aria-label="Abrir menú" class="md:hidden p-2.5 rounded-xl border border-zinc-200 dark:border-white/[0.08] text-zinc-700 dark:text-zinc-300">
+                    <i data-lucide="menu" class="w-4 h-4"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Dropdown Móvil -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-zinc-200 dark:border-white/[0.08] bg-white dark:bg-darkbg px-4 py-3 space-y-1">
+            <a href="#formacion" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-zinc-100 dark:hover:bg-white/[0.05]">Formación Académica</a>
+            <a href="#experiencia" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-zinc-100 dark:hover:bg-white/[0.05]">Experiencia Profesional</a>
+            <a href="#stack" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-zinc-100 dark:hover:bg-white/[0.05]">Habilidades Técnicas</a>
+            <a href="#estilo-vida" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-zinc-100 dark:hover:bg-white/[0.05]">Más allá del código: Deporte</a>
+            <a href="#contacto" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-zinc-100 dark:hover:bg-white/[0.05]">Contacto</a>
+        </div>
+    </header>
+
+    <!-- ==========================================================================
+         CONTENIDO PRINCIPAL
+         ========================================================================== -->
+    <main class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-28 pb-20 space-y-24">
+
+        <!-- ==========================================================================
+             2. HERO SECTION
+             ========================================================================== -->
+        <section id="inicio" class="pt-2 sm:pt-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <!-- Badge de Disponibilidad -->
+                    <div class="inline-flex flex-wrap items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-sportgreen/30 bg-sportgreen/10 text-sportgreen text-xs font-mono font-medium">
+                        <span class="relative flex h-2 w-2">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-sportgreen opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-sportgreen"></span>
+                        </span>
+                        <span>Disponibilidad inmediata · Permiso B (Vehículo propio)</span>
+                    </div>
+
+                    <!-- Nombre y Titular -->
+                    <div class="space-y-3">
+                        <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.4rem] font-extrabold tracking-tight leading-[1.08]">
+                            Daniel Ioan <span class="bg-gradient-to-r from-electric via-blue-400 to-cyanaccent bg-clip-text text-transparent">Ciuperciuc</span>
+                        </h1>
+                        <p class="text-lg sm:text-xl font-semibold text-zinc-800 dark:text-zinc-200 leading-snug">
+                            Desarrollador Multiplataforma (DAM) <span class="text-electric font-mono">&amp;</span> Estudiante de <span class="text-cyanaccent">Máster en IA y Big Data</span>
+                        </p>
+                    </div>
+
+                    <!-- Resumen Profesional -->
+                    <p class="text-base text-zinc-600 dark:text-zinc-400 max-w-2xl leading-relaxed">
+                        Perfil técnico con base sólida en desarrollo de software (<strong class="text-zinc-800 dark:text-zinc-200 font-medium">Java, Kotlin y SQL</strong>), actualmente ampliando conocimientos en <strong class="text-zinc-800 dark:text-zinc-200 font-medium">Inteligencia Artificial y Big Data</strong> en Zaragoza. Disciplinado, acostumbrado a entornos de alta exigencia y con mentalidad de aprendizaje continuo.
+                    </p>
+
+                    <!-- Cabecera compacta solo visible al imprimir el CV -->
+                    <div class="hidden print-only text-sm border-t border-b border-zinc-300 py-2">
+                        <strong>Ubicación:</strong> Zaragoza, España &nbsp;|&nbsp;
+                        <strong>Teléfono:</strong> 641 944 020 &nbsp;|&nbsp;
+                        <strong>Email:</strong> ciuperciucd51@gmail.com &nbsp;|&nbsp;
+                        <strong>Permiso B (Vehículo propio)</strong>
+                    </div>
+
+                    <!-- Botones de Acción Rápida -->
+                    <div class="flex flex-wrap items-center gap-3 pt-1 no-print">
+                        <a href="#contacto" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-gradient-to-r from-electric to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-semibold text-sm shadow-lg shadow-electric/25 transition-all">
+                            <i data-lucide="send" class="w-4 h-4"></i>
+                            <span>Hablar conmigo</span>
+                        </a>
+
+                        <button onclick="copyText('ciuperciucd51@gmail.com', 'Email')" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl border border-zinc-300 dark:border-white/[0.08] bg-white dark:bg-darkcard hover:border-electric text-zinc-800 dark:text-zinc-200 font-mono text-xs sm:text-sm transition-all">
+                            <i data-lucide="mail" class="w-4 h-4 text-electric"></i>
+                            <span>ciuperciucd51@gmail.com</span>
+                            <i data-lucide="copy" class="w-3.5 h-3.5 text-zinc-400"></i>
+                        </button>
+
+                        <button onclick="copyText('641 944 020', 'Teléfono')" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl border border-zinc-300 dark:border-white/[0.08] bg-white dark:bg-darkcard hover:border-cyanaccent text-zinc-800 dark:text-zinc-200 font-mono text-xs sm:text-sm transition-all">
+                            <i data-lucide="phone" class="w-4 h-4 text-cyanaccent"></i>
+                            <span>641 944 020</span>
+                        </button>
+
+                        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="js-linkedin-link p-3 rounded-xl border border-zinc-300 dark:border-white/[0.08] bg-white dark:bg-darkcard hover:border-electric text-zinc-700 dark:text-zinc-300 hover:text-electric transition-all">
+                            <i data-lucide="linkedin" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Terminal / Ficha Rápida en Bento -->
+                <div class="lg:col-span-5 no-print">
+                    <div class="bento-card rounded-2xl border border-zinc-200 dark:border-white/[0.08] bg-white/90 dark:bg-darkcard/90 backdrop-blur-xl p-5 sm:p-6 shadow-2xl">
+                        <div class="flex items-center justify-between pb-3.5 mb-4 border-b border-zinc-200 dark:border-white/[0.08]">
+                            <div class="flex items-center gap-1.5">
+                                <span class="w-3 h-3 rounded-full bg-rose-500/80"></span>
+                                <span class="w-3 h-3 rounded-full bg-amber-500/80"></span>
+                                <span class="w-3 h-3 rounded-full bg-emerald-500/80"></span>
+                            </div>
+                            <span class="text-xs font-mono text-zinc-400">daniel@zaragoza:~</span>
+                        </div>
+
+                        <div class="font-mono text-xs sm:text-[13px] space-y-2.5 text-zinc-700 dark:text-zinc-300">
+                            <div>
+                                <span class="text-electric">$</span> <span class="text-cyanaccent">whoami</span> --profile
+                            </div>
+                            <div class="pl-3 border-l-2 border-zinc-200 dark:border-zinc-800 space-y-1.5 text-xs">
+                                <p><span class="text-zinc-400">"nombre":</span> <span class="text-emerald-500">"Daniel Ioan Ciuperciuc"</span>,</p>
+                                <p><span class="text-zinc-400">"ciudad":</span> <span class="text-amber-500">"Zaragoza, España"</span>,</p>
+                                <p><span class="text-zinc-400">"actual":</span> <span class="text-cyanaccent">"Máster IA &amp; Big Data (Cesur)"</span>,</p>
+                                <p><span class="text-zinc-400">"titulacion":</span> <span class="text-blue-400">"Técnico Superior DAM"</span>,</p>
+                                <p><span class="text-zinc-400">"stack":</span> [<span class="text-blue-400">"Java"</span>, <span class="text-blue-400">"Kotlin"</span>, <span class="text-blue-400">"SQL"</span>, <span class="text-blue-400">"Git"</span>],</p>
+                                <p><span class="text-zinc-400">"off_screen":</span> [<span class="text-sportgreen">"Fútbol"</span>, <span class="text-sportgreen">"Pádel"</span>, <span class="text-sportgreen">"Gym"</span>]</p>
+                            </div>
+                            <div class="pt-3 mt-2 border-t border-zinc-200/70 dark:border-white/[0.06] flex items-center justify-between text-xs text-zinc-400">
+                                <span class="flex items-center gap-1.5">
+                                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-electric"></i>
+                                    Zaragoza, ES
+                                </span>
+                                <span class="text-sportgreen font-semibold flex items-center gap-1">
+                                    <i data-lucide="car" class="w-3.5 h-3.5"></i>
+                                    Carnet B + Coche
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             3. FORMACIÓN ACADÉMICA (BENTO GRID + MODAL DE TEMARIO DETALLADO)
+             ========================================================================== -->
+        <section id="formacion" class="reveal space-y-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-electric">01 // Educación</span>
+                    <h2 class="font-display text-2xl sm:text-3xl font-bold tracking-tight mt-1">Formación Académica</h2>
+                </div>
+                <p class="text-xs sm:text-sm text-zinc-500 dark:text-zinc-400 font-mono no-print">Haz clic en cualquier etapa para ver el detalle</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+                <!-- Formación 1: Máster en IA y Big Data (Centro Cesur) -->
+                <article onclick="openDetailModal('edu-master')" class="bento-card cursor-pointer lg:col-span-5 rounded-2xl border border-zinc-200 dark:border-white/[0.08] bg-white/85 dark:bg-darkcard/85 backdrop-blur-md p-6 flex flex-col justify-between space-y-5 group">
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="px-2.5 py-1 rounded-md text-xs font-mono font-semibold bg-cyanaccent/15 text-cyanaccent border border-cyanaccent/25">
+                                2026 – Actualidad
+                            </span>
+                            <span class="text-xs font-mono text-zinc-400 group-hover:text-cyanaccent transition-colors flex items-center gap-1 no-print">
+                                <span>Detalle</span>
+                                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                            </span>
+                        </div>
+                        <div class="w-10 h-10 rounded-xl bg-cyanaccent/10 border border-cyanaccent/20 flex items-center justify-center text-cyanaccent">
+                            <i data-lucide="brain-circuit" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display text-lg sm:text-xl font-bold group-hover:text-cyanaccent transition-colors">Máster en Inteligencia Artificial y Big Data</h3>
+                            <p class="text-sm font-semibold text-electric mt-0.5">Centro Cesur · Zaragoza</p>
+                        </div>
+                        <p class="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+                            Máster en curso, orientado en esta primera fase a los fundamentos teóricos de la Inteligencia Artificial y el Big Data, análisis de datos y arquitecturas inteligentes.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 pt-3 border-t border-zinc-200/70 dark:border-white/[0.06]">
+                        <span class="px-2.5 py-1 text-[11px] font-mono rounded-lg bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300">Inteligencia Artificial</span>
+                        <span class="px-2.5 py-1 text-[11px] font-mono rounded-lg bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300">Big Data</span>
+                        <span class="px-2.5 py-1 text-[11px] font-mono rounded-lg bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300">En curso</span>
+                    </div>
+                </article>
+
+                <!-- Formación 2: CFGS DAM (Colegio Montessori) -->
+                <article onclick="openDetailModal('edu-dam')" class="bento-card cursor-pointer lg:col-span-7 rounded-2xl border border-zinc-200 dark:border-white/[0.08] bg-white/85 dark:bg-darkcard/85 backdrop-blur-md p-6 flex flex-col justify-between space-y-5 group">
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="px-2.5 py-1 rounded-md text-xs font-mono font-semibold bg-electric/15 text-electric border border-electric/25">
+                                2024 – 2026
+                            </span>
+                            <span class="text-xs font-mono text-zinc-400 group-hover:text-electric transition-colors flex items-center gap-1 no-print">
+                                <span>Ver temario completo (9 módulos)</span>
+                                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                            </span>
+                        </div>
+                        <div class="w-10 h-10 rounded-xl bg-electric/10 border border-electric/20 flex items-center justify-center text-electric">
+                            <i data-lucide="code-2" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display text-lg sm:text-xl font-bold group-hover:text-electric transition-colors">CFGS en Desarrollo de Aplicaciones Multiplataforma (DAM)</h3>
+                            <p class="text-sm font-semibold text-cyanaccent mt-0.5">Colegio Montessori · Zaragoza</p>
+                        </div>
+                        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2 text-xs sm:text-sm text-zinc-600 dark:text-zinc-400 pt-1">
+                            <li class="flex items-start gap-2"><span class="text-electric">▹</span><span>POO en Java (herencia, interfaces, colecciones, ficheros)</span></li>
+                            <li class="flex items-start gap-2"><span class="text-electric">▹</span><span>Bases de datos relacionales, modelado E-R y SQL</span></li>
+                            <li class="flex items-start gap-2"><span class="text-electric">▹</span><span>Desarrollo móvil en Kotlin (Android) y Swift (iOS)</span></li>
+                            <li class="flex items-start gap-2"><span class="text-electric">▹</span><span>Acceso a datos, concurrencia y servicios en red</span></li>
+                            <li class="flex items-start gap-2"><span class="text-electric">▹</span><span>Interfaces gráficas de escritorio, HTML/XML y ERP/CRM</span></li>
+                            <li class="flex items-start gap-2"><span class="text-electric">▹</span><span>Git/GitHub, pruebas, depuración y redes básicas</span></li>
+                        </ul>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 pt-3 border-t border-zinc-200/70 dark:border-white/[0.06]">
+                        <span class="px-2.5 py-1 text-[11px] font-mono rounded-lg bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300">Java POO</span>
+                        <span class="px-2.5 py-1 text-[11px] font-mono rounded-lg bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300">Kotlin &amp; Swift</span>
+                        <span class="px-2.5 py-1 text-[11px] font-mono rounded-lg bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300">SQL &amp; Acceso a Datos</span>
+                        <span class="px-2.5 py-1 text-[11px] font-mono rounded-lg bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300">Git / GitHub</span>
+                    </div>
+                </article>
+
+                <!-- Formación 3: Bachillerato Tecnológico (IES El Portillo) -->
+                <article onclick="openDetailModal('edu-bach')" class="bento-card cursor-pointer lg:col-span-12 rounded-2xl border border-zinc-200 dark:border-white/[0.08] bg-white/85 dark:bg-darkcard/85 backdrop-blur-md p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 group">
+                    <div class="flex items-start sm:items-center gap-4">
+                        <div class="w-11 h-11 rounded-xl bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-white/[0.08] flex items-center justify-center text-zinc-600 dark:text-zinc-300 shrink-0">
+                            <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <div class="flex flex-wrap items-center gap-2">
+                                <h3 class="font-display text-base sm:text-lg font-bold group-hover:text-electric transition-colors">Bachillerato Tecnológico</h3>
+                                <span class="px-2 py-0.5 rounded text-xs font-mono bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-400">2022 – 2024</span>
+                            </div>
+                            <p class="text-sm text-zinc-500 dark:text-zinc-400 mt-0.5">
+                                <strong class="text-zinc-700 dark:text-zinc-300 font-medium">IES El Portillo</strong> · Base científico-técnica en matemáticas, física y tecnología.
+                            </p>
+                        </div>
+                    </div>
+                    <span class="text-xs font-mono text-zinc-400 group-hover:text-electric transition-colors flex items-center gap-1 shrink-0 no-print">
+                        <span>Ver detalle</span>
+                        <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                    </span>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             4. EXPERIENCIA PROFESIONAL
+             ========================================================================== -->
+        <section id="experiencia" class="reveal space-y-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-electric">02 // Trayectoria</span>
+                    <h2 class="font-display text-2xl sm:text-3xl font-bold tracking-tight mt-1">Experiencia Profesional</h2>
+                </div>
+                <p class="text-xs sm:text-sm text-zinc-500 dark:text-zinc-400 font-mono">Sistemas IT, Soporte Técnico &amp; Trabajo bajo presión</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Experiencia 1: McDonald's -->
+                <article onclick="openDetailModal('exp-mcd')" class="bento-card cursor-pointer rounded-2xl border border-zinc-200 dark:border-white/[0.08] bg-white/85 dark:bg-darkcard/85 backdrop-blur-md p-6 sm:p-7 flex flex-col justify-between space-y-5 group">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="px-2.5 py-1 rounded-md text-xs font-mono font-semibold bg-sportgreen/15 text-sportgreen border border-sportgreen/25">
+                                Octubre 2026 – Actualidad
+                            </span>
+                            <span class="text-xs font-mono text-zinc-400 group-hover:text-electric transition-colors flex items-center gap-1 no-print">
+                                <span>Detalle</span>
+                                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                            </span>
+                        </div>
+
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-500 shrink-0">
+                                <i data-lucide="zap" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-display text-xl font-bold group-hover:text-electric transition-colors">Equipo de Restaurante</h3>
+                                <p class="text-sm font-semibold text-zinc-600 dark:text-zinc-300">McDonald's · Zaragoza</p>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-2.5 text-sm text-zinc-600 dark:text-zinc-400">
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-sportgreen mt-1 font-bold">▹</span>
+                                <span>Atención directa al cliente en un entorno de alta demanda, resolviendo incidencias en el momento.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-sportgreen mt-1 font-bold">▹</span>
+                                <span>Trabajo en equipo coordinado con el resto de puestos para cumplir los tiempos de servicio.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-sportgreen mt-1 font-bold">▹</span>
+                                <span>Compaginación del trabajo con los estudios del máster, con puntualidad y organización.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="flex flex-wrap gap-1.5 pt-3 border-t border-zinc-200/70 dark:border-white/[0.06]">
+                        <span class="px-2.5 py-1 text-[11px] font-mono rounded-lg bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300">Alta Demanda</span>
+                        <span class="px-2.5 py-1 text-[11px] font-mono rounded-lg bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300">Trabajo en Equipo</span>
+                        <span class="px-2.5 py-1 text-[11px] font-mono rounded-lg bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300">Organización</span>
+                    </div>
+                </article>
+
+                <!-- Experiencia 2: Scan Digital S.L. -->
+                <article onclick="openDetailModal('exp-scandigital')" class="bento-card cursor-pointer rounded-2xl border border-zinc-200 dark:border-white/[0.08] bg-white/85 dark:bg-darkcard/85 backdrop-blur-md p-6 sm:p-7 flex flex-col justify-between space-y-5 group">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="px-2.5 py-1 rounded-md text-xs font-mono font-semibold bg-electric/15 text-electric border border-electric/25">
+                                Marzo 2025
+                            </span>
+                            <span class="text-xs font-mono text-zinc-400 group-hover:text-electric transition-colors flex items-center gap-1 no-print">
+                                <span>Ver 6 funciones</span>
+                                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                            </span>
+                        </div>
+
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-11 h-11 rounded-xl bg-electric/10 border border-electric/20 flex items-center justify-center text-electric shrink-0">
+                                <i data-lucide="server-cog" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-display text-xl font-bold group-hover:text-electric transition-colors">Técnico en Prácticas</h3>
+                                <p class="text-sm font-semibold text-cyanaccent">Scan Digital S.L. · Zaragoza</p>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-2.5 text-sm text-zinc-600 dark:text-zinc-400">
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-electric mt-1 font-bold">▹</span>
+                                <span>Mantenimiento preventivo y correctivo de impresoras y equipos multifunción: diagnóstico de averías, sustitución de piezas y pruebas finales.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-electric mt-1 font-bold">▹</span>
+                                <span>Instalación y configuración de equipos en red en empresas clientes, instalación de controladores y puesta en marcha operativa.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-electric mt-1 font-bold">▹</span>
+                                <span>Atención directa al cliente, gestión de flota en alquiler y registro técnico de incidencias y soluciones aplicadas.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="flex flex-wrap gap-1.5 pt-3 border-t border-zinc-200/70 dark:border-white/[0.06]">
+                        <span class="px-2.5 py-1 text-[11px] font-mono rounded-lg bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300">Configuración en Red</span>
+                        <span class="px-2.5 py-1 text-[11px] font-mono rounded-lg bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300">Diagnóstico Hardware</span>
+                        <span class="px-2.5 py-1 text-[11px] font-mono rounded-lg bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300">Soporte Cliente</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             5. HABILIDADES TÉCNICAS & STACK (CON FILTROS DINÁMICOS)
+             ========================================================================== -->
+        <section id="stack" class="reveal space-y-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-electric">03 // Competencias</span>
+                    <h2 class="font-display text-2xl sm:text-3xl font-bold tracking-tight mt-1">Habilidades Técnicas</h2>
+                </div>
+
+                <!-- Filtros Interactivos -->
+                <div class="flex flex-wrap gap-2 no-print" id="stack-filters">
+                    <button data-filter="all" class="filter-btn active px-3.5 py-2 rounded-xl text-xs font-mono font-semibold bg-electric text-white shadow-md shadow-electric/20 transition-all">
+                        Todo
+                    </button>
+                    <button data-filter="backend-mobile" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-mono font-medium border border-zinc-200 dark:border-white/[0.08] bg-white dark:bg-darkcard text-zinc-600 dark:text-zinc-400 hover:border-electric transition-all">
+                        Backend &amp; Móvil
+                    </button>
+                    <button data-filter="data-ai" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-mono font-medium border border-zinc-200 dark:border-white/[0.08] bg-white dark:bg-darkcard text-zinc-600 dark:text-zinc-400 hover:border-electric transition-all">
+                        Datos &amp; IA
+                    </button>
+                    <button data-filter="tools-sys" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-mono font-medium border border-zinc-200 dark:border-white/[0.08] bg-white dark:bg-darkcard text-zinc-600 dark:text-zinc-400 hover:border-electric transition-all">
+                        Herramientas &amp; Sistemas
+                    </button>
+                </div>
+            </div>
+
+            <!-- Grid Dinámico de Habilidades -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" id="stack-grid">
+                <!-- Renderizado mediante JS -->
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             6. MÁS ALLÁ DEL CÓDIGO: DEPORTE Y ESTILO DE VIDA (BENTO VISUAL)
+             ========================================================================== -->
+        <section id="estilo-vida" class="reveal space-y-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-sportgreen">04 // Lado Personal</span>
+                    <h2 class="font-display text-2xl sm:text-3xl font-bold tracking-tight mt-1">Más allá del código: Deporte y Estilo de Vida</h2>
+                </div>
+                <p class="text-xs sm:text-sm text-zinc-500 dark:text-zinc-400 font-mono">Disciplina dentro y fuera de la pantalla</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-5">
+                <!-- Tarjeta Principal Filosofía Deportiva (5 cols) -->
+                <div class="bento-card sport-card md:col-span-5 rounded-2xl border border-zinc-200 dark:border-white/[0.08] bg-gradient-to-br from-white to-emerald-50/40 dark:from-darkcard dark:to-emerald-950/20 backdrop-blur-md p-6 sm:p-7 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sportgreen/15 border border-sportgreen/25 text-sportgreen text-xs font-mono font-semibold">
+                            <i data-lucide="activity" class="w-3.5 h-3.5"></i>
+                            <span>Vida Activa &amp; Mentalidad</span>
+                        </div>
+                        <h3 class="font-display text-xl sm:text-2xl font-bold leading-snug">
+                            El deporte es mi motor de energía, enfoque y constancia
+                        </h3>
+                        <p class="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+                            Fuera del ordenador soy una persona muy activa y apasionada por el deporte. Practicar deporte a diario me ayuda a despejar la mente, mantener la disciplina y compaginar con éxito mi trabajo actual y el Máster en Inteligencia Artificial y Big Data.
+                        </p>
+                        <p class="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+                            Los valores que entreno cada semana —compañerismo, estrategia y superación— son los mismos que aplico en cada proyecto técnico.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-zinc-200/70 dark:border-white/[0.06] flex items-center justify-between text-xs font-mono text-zinc-500 dark:text-zinc-400">
+                        <span>Equilibrio Mente · Cuerpo</span>
+                        <span class="text-sportgreen font-semibold">100% Activo</span>
+                    </div>
+                </div>
+
+                <!-- Grid de 3 Deportes + Hábitos (7 cols) -->
+                <div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <!-- Fútbol -->
+                    <div class="bento-card sport-card rounded-2xl border border-zinc-200 dark:border-white/[0.08] bg-white/85 dark:bg-darkcard/85 backdrop-blur-md p-5 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <div class="w-10 h-10 rounded-xl bg-sportgreen/10 border border-sportgreen/25 flex items-center justify-center text-sportgreen text-lg">
+                                ⚽
+                            </div>
+                            <span class="text-[11px] font-mono text-sportgreen bg-sportgreen/10 px-2 py-0.5 rounded">Equipo</span>
+                        </div>
+                        <h4 class="font-display text-lg font-bold">Fútbol</h4>
+                        <p class="text-xs sm:text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+                            Pasión por el fútbol, el juego colectivo, la visión táctica y el compromiso con el equipo para lograr objetivos comunes.
+                        </p>
+                    </div>
+
+                    <!-- Pádel -->
+                    <div class="bento-card sport-card rounded-2xl border border-zinc-200 dark:border-white/[0.08] bg-white/85 dark:bg-darkcard/85 backdrop-blur-md p-5 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <div class="w-10 h-10 rounded-xl bg-cyanaccent/10 border border-cyanaccent/25 flex items-center justify-center text-cyanaccent text-lg">
+                                🎾
+                            </div>
+                            <span class="text-[11px] font-mono text-cyanaccent bg-cyanaccent/10 px-2 py-0.5 rounded">Estrategia</span>
+                        </div>
+                        <h4 class="font-display text-lg font-bold">Pádel</h4>
+                        <p class="text-xs sm:text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+                            Agilidad mental, toma rápida de decisiones, reflejos y comunicación constante en pareja dentro de la pista.
+                        </p>
+                    </div>
+
+                    <!-- Gimnasio & Entrenamiento -->
+                    <div class="bento-card sport-card rounded-2xl border border-zinc-200 dark:border-white/[0.08] bg-white/85 dark:bg-darkcard/85 backdrop-blur-md p-5 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <div class="w-10 h-10 rounded-xl bg-electric/10 border border-electric/25 flex items-center justify-center text-electric">
+                                <i data-lucide="dumbbell" class="w-5 h-5"></i>
+                            </div>
+                            <span class="text-[11px] font-mono text-electric bg-electric/10 px-2 py-0.5 rounded">Constancia</span>
+                        </div>
+                        <h4 class="font-display text-lg font-bold">Gimnasio &amp; Fuerza</h4>
+                        <p class="text-xs sm:text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+                            Disciplina diaria, superación personal y mentalidad de progreso continuo paso a paso.
+                        </p>
+                    </div>
+
+                    <!-- Deporte en General -->
+                    <div class="bento-card sport-card rounded-2xl border border-zinc-200 dark:border-white/[0.08] bg-white/85 dark:bg-darkcard/85 backdrop-blur-md p-5 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/25 flex items-center justify-center text-amber-500">
+                                <i data-lucide="flame" class="w-5 h-5"></i>
+                            </div>
+                            <span class="text-[11px] font-mono text-amber-500 bg-amber-500/10 px-2 py-0.5 rounded">Energía</span>
+                        </div>
+                        <h4 class="font-display text-lg font-bold">Deporte &amp; Hábitos Saludables</h4>
+                        <p class="text-xs sm:text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+                            Siempre dispuesto a cualquier reto deportivo, manteniendo altos niveles de energía, resiliencia y actitud positiva.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             7. IDIOMAS E INFORMACIÓN ADICIONAL (BENTO COMPACTO)
+             ========================================================================== -->
+        <section class="reveal space-y-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+                <!-- Idiomas (5 cols) -->
+                <div class="bento-card lg:col-span-5 rounded-2xl border border-zinc-200 dark:border-white/[0.08] bg-white/85 dark:bg-darkcard/85 backdrop-blur-md p-6 space-y-4">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-9 h-9 rounded-xl bg-cyanaccent/10 border border-cyanaccent/20 flex items-center justify-center text-cyanaccent">
+                            <i data-lucide="languages" class="w-4 h-4"></i>
+                        </div>
+                        <h3 class="font-display text-lg font-bold">Idiomas</h3>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-2.5">
+                        <div class="p-3 rounded-xl bg-zinc-100/80 dark:bg-zinc-900/90 border border-zinc-200/70 dark:border-white/[0.06]">
+                            <p class="font-bold text-sm">Español</p>
+                            <p class="text-xs font-mono text-electric mt-1">Nativo</p>
+                        </div>
+                        <div class="p-3 rounded-xl bg-zinc-100/80 dark:bg-zinc-900/90 border border-zinc-200/70 dark:border-white/[0.06]">
+                            <p class="font-bold text-sm">Rumano</p>
+                            <p class="text-xs font-mono text-cyanaccent mt-1">Nativo</p>
+                        </div>
+                        <div class="p-3 rounded-xl bg-zinc-100/80 dark:bg-zinc-900/90 border border-zinc-200/70 dark:border-white/[0.06]">
+                            <p class="font-bold text-sm">Inglés</p>
+                            <p class="text-xs font-mono text-zinc-500 dark:text-zinc-400 mt-1">Intermedio</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Información Adicional (7 cols) -->
+                <div class="bento-card lg:col-span-7 rounded-2xl border border-zinc-200 dark:border-white/[0.08] bg-white/85 dark:bg-darkcard/85 backdrop-blur-md p-6 space-y-4">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-9 h-9 rounded-xl bg-electric/10 border border-electric/20 flex items-center justify-center text-electric">
+                            <i data-lucide="badge-check" class="w-4 h-4"></i>
+                        </div>
+                        <h3 class="font-display text-lg font-bold">Información Adicional &amp; Soft Skills</h3>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2.5">
+                        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-sportgreen/10 border border-sportgreen/25 text-sportgreen text-xs font-mono font-medium">
+                            <i data-lucide="car" class="w-3.5 h-3.5"></i>
+                            Permiso de conducir B (vehículo propio)
+                        </span>
+                        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-electric/10 border border-electric/25 text-electric text-xs font-mono font-medium">
+                            <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                            Disponibilidad inmediata
+                        </span>
+                        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-zinc-100 dark:bg-zinc-900 border border-zinc-200/70 dark:border-white/[0.06] text-xs font-medium">
+                            Aprendizaje rápido
+                        </span>
+                        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-zinc-100 dark:bg-zinc-900 border border-zinc-200/70 dark:border-white/[0.06] text-xs font-medium">
+                            Trabajo en equipo
+                        </span>
+                        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-zinc-100 dark:bg-zinc-900 border border-zinc-200/70 dark:border-white/[0.06] text-xs font-medium">
+                            Comunicación efectiva
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             8. SECCIÓN DE CONTACTO / CTA FINAL
+             ========================================================================== -->
+        <section id="contacto" class="reveal space-y-6">
+            <div class="bento-card rounded-3xl border border-zinc-200 dark:border-white/[0.08] bg-gradient-to-br from-white via-zinc-50 to-blue-50/50 dark:from-darkcard dark:via-darkcard dark:to-blue-950/20 p-7 sm:p-10 shadow-xl">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-4">
+                        <span class="text-xs font-mono uppercase tracking-widest text-electric">05 // Contacto Directo</span>
+                        <h2 class="font-display text-2xl sm:text-4xl font-extrabold tracking-tight">
+                            ¿Hablamos sobre una oportunidad o proyecto?
+                        </h2>
+                        <p class="text-sm sm:text-base text-zinc-600 dark:text-zinc-400 leading-relaxed max-w-xl">
+                            Disponible de forma inmediata en Zaragoza (y con movilidad propia) para incorporarme a equipos de desarrollo de software, backend, soporte IT o proyectos vinculados a Inteligencia Artificial y Big Data.
+                        </p>
+
+                        <!-- Botones de Acción Directa -->
+                        <div class="flex flex-wrap gap-3 pt-2 no-print">
+                            <a href="mailto:ciuperciucd51@gmail.com?subject=Contacto%20desde%20tu%20Portafolio%20Web" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-electric hover:bg-blue-600 text-white font-semibold text-sm shadow-lg shadow-electric/25 transition-all">
+                                <i data-lucide="mail" class="w-4 h-4"></i>
+                                <span>Enviar Email</span>
+                            </a>
+
+                            <a href="https://wa.me/34641944020" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-sportgreen hover:bg-emerald-600 text-white font-semibold text-sm shadow-lg shadow-sportgreen/20 transition-all">
+                                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                                <span>WhatsApp</span>
+                            </a>
+
+                            <a href="tel:+34641944020" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl border border-zinc-300 dark:border-white/[0.08] bg-white dark:bg-darkbg hover:border-cyanaccent text-sm font-mono font-medium transition-all">
+                                <i data-lucide="phone-call" class="w-4 h-4 text-cyanaccent"></i>
+                                <span>Llamar</span>
+                            </a>
+
+                            <a href="#" target="_blank" rel="noopener noreferrer" class="js-linkedin-link inline-flex items-center gap-2 px-4 py-3 rounded-xl border border-zinc-300 dark:border-white/[0.08] bg-white dark:bg-darkbg hover:border-electric text-sm font-mono font-medium transition-all">
+                                <i data-lucide="linkedin" class="w-4 h-4 text-electric"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta Resumen de Datos Copiables -->
+                    <div class="lg:col-span-5 space-y-3">
+                        <div class="p-4 rounded-2xl border border-zinc-200 dark:border-white/[0.08] bg-white/90 dark:bg-darkbg/90 flex items-center justify-between gap-3">
+                            <div class="flex items-center gap-3 overflow-hidden">
+                                <div class="w-9 h-9 rounded-lg bg-electric/10 flex items-center justify-center text-electric shrink-0">
+                                    <i data-lucide="mail" class="w-4 h-4"></i>
+                                </div>
+                                <div class="overflow-hidden">
+                                    <p class="text-[11px] font-mono text-zinc-400">Correo electrónico</p>
+                                    <p class="text-xs sm:text-sm font-mono font-semibold truncate">ciuperciucd51@gmail.com</p>
+                                </div>
+                            </div>
+                            <button onclick="copyText('ciuperciucd51@gmail.com', 'Email')" class="px-3 py-1.5 rounded-lg bg-zinc-100 dark:bg-zinc-900 hover:bg-electric hover:text-white text-xs font-mono transition-colors shrink-0 no-print">
+                                Copiar
+                            </button>
+                        </div>
+
+                        <div class="p-4 rounded-2xl border border-zinc-200 dark:border-white/[0.08] bg-white/90 dark:bg-darkbg/90 flex items-center justify-between gap-3">
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 rounded-lg bg-cyanaccent/10 flex items-center justify-center text-cyanaccent shrink-0">
+                                    <i data-lucide="phone" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <p class="text-[11px] font-mono text-zinc-400">Teléfono directo</p>
+                                    <p class="text-xs sm:text-sm font-mono font-semibold">641 944 020</p>
+                                </div>
+                            </div>
+                            <button onclick="copyText('641 944 020', 'Teléfono')" class="px-3 py-1.5 rounded-lg bg-zinc-100 dark:bg-zinc-900 hover:bg-cyanaccent hover:text-white text-xs font-mono transition-colors shrink-0 no-print">
+                                Copiar
+                            </button>
+                        </div>
+
+                        <div class="p-4 rounded-2xl border border-zinc-200 dark:border-white/[0.08] bg-white/90 dark:bg-darkbg/90 flex items-center gap-3">
+                            <div class="w-9 h-9 rounded-lg bg-sportgreen/10 flex items-center justify-center text-sportgreen shrink-0">
+                                <i data-lucide="map-pin" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <p class="text-[11px] font-mono text-zinc-400">Ubicación</p>
+                                <p class="text-xs sm:text-sm font-mono font-semibold">Zaragoza, España · Carnet B</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-zinc-200 dark:border-white/[0.08] py-8 text-xs text-zinc-500 dark:text-zinc-400 no-print">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p class="font-mono">© 2026 Daniel Ioan Ciuperciuc · Desarrollador Multiplataforma &amp; IA</p>
+            <p class="font-mono text-zinc-400">Zaragoza, España · ciuperciucd51@gmail.com</p>
+        </div>
+    </footer>
+
+    <!-- ==========================================================================
+         MODAL INTERACTIVO DE DETALLE (FORMACIÓN Y EXPERIENCIA)
+         ========================================================================== -->
+    <div id="detail-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+        <div class="relative w-full max-w-2xl rounded-2xl border border-zinc-200 dark:border-white/[0.1] bg-white dark:bg-darkcard p-6 sm:p-8 shadow-2xl space-y-5 max-h-[88vh] overflow-y-auto">
+            <div class="flex items-start justify-between gap-4">
+                <div class="space-y-1">
+                    <span id="modal-badge" class="text-xs font-mono text-cyanaccent uppercase tracking-wider"></span>
+                    <h3 id="modal-title" class="font-display text-xl sm:text-2xl font-bold"></h3>
+                    <p id="modal-subtitle" class="text-sm font-medium text-electric"></p>
+                </div>
+                <button onclick="closeDetailModal()" aria-label="Cerrar ventana" class="p-2 rounded-xl border border-zinc-200 dark:border-white/[0.08] hover:border-electric text-zinc-500 hover:text-zinc-900 dark:hover:text-white transition-colors">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <ul id="modal-list" class="space-y-2.5 text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed"></ul>
+
+            <div class="pt-4 border-t border-zinc-200 dark:border-white/[0.08] flex justify-end">
+                <button onclick="closeDetailModal()" class="px-4 py-2 rounded-xl bg-electric text-white text-xs font-mono font-semibold hover:bg-blue-600 transition-colors">
+                    Cerrar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contenedor de Notificaciones Toast -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+    <!-- ==========================================================================
+         JAVASCRIPT INTERACTIVO
+         ========================================================================== -->
+    <script>
+        // Datos detallados para el Modal (Formación y Experiencia 100% fieles al CV)
+        const DETAILS_DATA = {
+            'edu-master': {
+                badge: 'Formación Académica · 2026 – Actualidad',
+                title: 'Máster en Inteligencia Artificial y Big Data',
+                subtitle: 'Centro Cesur · Zaragoza',
+                items: [
+                    'Máster en curso, orientado en esta primera fase a los fundamentos teóricos de la Inteligencia Artificial y el Big Data.',
+                    'Análisis de ecosistemas de datos masivos, aprendizaje automático y aplicación práctica de modelos inteligentes en soluciones de software.',
+                    'Compaginado activamente con empleo a tiempo parcial manteniendo un alto nivel de organización y puntualidad.'
+                ]
+            },
+            'edu-dam': {
+                badge: 'Formación Académica · 2024 – 2026',
+                title: 'Ciclo Formativo de Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)',
+                subtitle: 'Colegio Montessori · Zaragoza',
+                items: [
+                    'Programación orientada a objetos en Java: clases, herencia, polimorfismo, interfaces, colecciones, gestión de excepciones y ficheros.',
+                    'Bases de datos: diseño de modelos entidad-relación y relacional, normalización, SQL (creación de tablas, consultas, joins y subconsultas) y gestión de bases de datos relacionales.',
+                    'Acceso a datos: conexión de aplicaciones con bases de datos y persistencia de la información.',
+                    'Desarrollo de interfaces: diseño de interfaces gráficas de usuario para aplicaciones de escritorio.',
+                    'Programación multimedia y de dispositivos móviles: desarrollo de aplicaciones móviles en Kotlin (Android) y Swift (iOS).',
+                    'Programación de servicios y procesos: programación concurrente, hilos y comunicación en red.',
+                    'Entornos de desarrollo: control de versiones con Git y GitHub, pruebas, depuración y documentación de software.',
+                    'Lenguajes de marcas y sistemas de gestión empresarial: HTML, XML y nociones de ERP/CRM.',
+                    'Sistemas informáticos: instalación y configuración de sistemas operativos y redes básicas.'
+                ]
+            },
+            'edu-bach': {
+                badge: 'Formación Académica · 2022 – 2024',
+                title: 'Bachillerato Tecnológico',
+                subtitle: 'IES El Portillo · Zaragoza',
+                items: [
+                    'Base científico-técnica sólida en matemáticas, física y tecnología.',
+                    'Desarrollo del pensamiento analítico y resolución estructurada de problemas técnicos.'
+                ]
+            },
+            'exp-mcd': {
+                badge: 'Experiencia Profesional · Octubre 2026 – Actualidad',
+                title: 'Equipo de Restaurante',
+                subtitle: "McDonald's · Zaragoza",
+                items: [
+                    'Atención directa al cliente en un entorno de alta demanda, resolviendo incidencias en el momento.',
+                    'Trabajo en equipo coordinado con el resto de puestos para cumplir los tiempos de servicio.',
+                    'Compaginación del trabajo con los estudios del máster, con puntualidad y organización.'
+                ]
+            },
+            'exp-scandigital': {
+                badge: 'Experiencia Profesional · Marzo 2025',
+                title: 'Técnico en Prácticas',
+                subtitle: 'Scan Digital S.L. · Zaragoza',
+                items: [
+                    'Mantenimiento preventivo y correctivo de impresoras y equipos multifunción: diagnóstico de averías, sustitución de piezas y consumibles y pruebas finales de funcionamiento.',
+                    'Instalación y configuración de equipos en las instalaciones de empresas clientes: conexión a red, instalación de controladores y puesta en marcha operativa.',
+                    'Atención directa al cliente: explicación del uso de los equipos y resolución de dudas e incidencias en el momento.',
+                    'Apoyo en la gestión del servicio de alquiler: alta, seguimiento y control de los dispositivos asignados a cada cliente.',
+                    'Registro de las incidencias atendidas y de los soluciones aplicadas, siguiendo los procedimientos de la empresa.',
+                    'Trabajo en equipo con los técnicos de la empresa, aprendiendo sus métodos y herramientas de diagnóstico.'
+                ]
+            }
+        };
+
+        // Datos del Stack Tecnológico (categorizados para los filtros)
+        const STACK_ITEMS = [
+            {
+                category: 'backend-mobile',
+                badge: 'Lenguajes & Móvil',
+                title: 'Java & Kotlin',
+                desc: 'POO en Java (herencia, interfaces, colecciones, ficheros), aplicaciones Android en Kotlin y nociones en Swift (iOS).',
+                tags: ['Java', 'Kotlin', 'Swift (nociones)', 'POO']
+            },
+            {
+                category: 'backend-mobile',
+                badge: 'Arquitectura & Red',
+                title: 'Backend & Concurrencia',
+                desc: 'Desarrollo multiplataforma, acceso a datos, persistencia, hilos, programación concurrente y comunicación en red.',
+                tags: ['Backend', 'Multiplataforma', 'Hilos / Red', 'UI Escritorio']
+            },
+            {
+                category: 'data-ai',
+                badge: 'Bases de Datos',
+                title: 'SQL & Diseño Relacional',
+                desc: 'Modelado Entidad-Relación (E-R), normalización, creación de tablas, joins, subconsultas y gestión de BD relacionales.',
+                tags: ['SQL', 'Modelado E-R', 'Normalización', 'Persistencia']
+            },
+            {
+                category: 'data-ai',
+                badge: 'En Formación (Cesur)',
+                title: 'IA & Big Data',
+                desc: 'Fundamentos teóricos de la Inteligencia Artificial y el Big Data aplicados al análisis y procesamiento inteligente.',
+                tags: ['Inteligencia Artificial', 'Big Data', 'Máster en curso']
+            },
+            {
+                category: 'tools-sys',
+                badge: 'Control de Versiones',
+                title: 'Git, GitHub & Calidad',
+                desc: 'Flujos de trabajo colaborativos con Git/GitHub, pruebas de software, depuración y documentación técnica.',
+                tags: ['Git', 'GitHub', 'Testing', 'Debugging']
+            },
+            {
+                category: 'tools-sys',
+                badge: 'Marcas & Gestión',
+                title: 'HTML, XML & ERP/CRM',
+                desc: 'Estructuración de datos e interfaces mediante lenguajes de marcas y fundamentos de sistemas ERP/CRM empresariales.',
+                tags: ['HTML', 'XML', 'ERP / CRM']
+            },
+            {
+                category: 'tools-sys',
+                badge: 'Infraestructura',
+                title: 'Sistemas & Redes',
+                desc: 'Instalación y configuración de sistemas operativos, redes básicas, diagnóstico hardware y puesta en marcha en cliente.',
+                tags: ['Sistemas Operativos', 'Redes Básicas', 'Soporte Técnico']
+            }
+        ];
+
+        document.addEventListener('DOMContentLoaded', () => {
+            applyConfigLinks();
+            renderStack('all');
+            setupStackFilters();
+            setupThemeToggle();
+            setupMobileMenu();
+            setupScrollReveal();
+            lucide.createIcons();
+        });
+
+        function applyConfigLinks() {
+            document.querySelectorAll('.js-linkedin-link').forEach(el => {
+                el.href = PROFILE_CONFIG.linkedinUrl;
+            });
+        }
+
+        function renderStack(filter) {
+            const grid = document.getElementById('stack-grid');
+            const filtered = filter === 'all' ? STACK_ITEMS : STACK_ITEMS.filter(item => item.category === filter);
+
+            grid.innerHTML = filtered.map(item => `
+                <div class="bento-card rounded-2xl border border-zinc-200 dark:border-white/[0.08] bg-white/85 dark:bg-darkcard/85 backdrop-blur-md p-5 flex flex-col justify-between space-y-4">
+                    <div class="space-y-2">
+                        <span class="text-[11px] font-mono uppercase tracking-wider text-cyanaccent">${item.badge}</span>
+                        <h3 class="font-display text-lg font-bold">${item.title}</h3>
+                        <p class="text-xs sm:text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">${item.desc}</p>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 pt-2 border-t border-zinc-200/70 dark:border-white/[0.06]">
+                        ${item.tags.map(tag => `
+                            <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300">
+                                ${tag}
+                            </span>
+                        `).join('')}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function setupStackFilters() {
+            const buttons = document.querySelectorAll('.filter-btn');
+            buttons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    buttons.forEach(b => {
+                        b.classList.remove('active', 'bg-electric', 'text-white', 'shadow-md', 'shadow-electric/20');
+                        b.classList.add('border', 'border-zinc-200', 'dark:border-white/[0.08]', 'bg-white', 'dark:bg-darkcard', 'text-zinc-600', 'dark:text-zinc-400');
+                    });
+                    btn.classList.add('active', 'bg-electric', 'text-white', 'shadow-md', 'shadow-electric/20');
+                    btn.classList.remove('border', 'border-zinc-200', 'dark:border-white/[0.08]', 'bg-white', 'dark:bg-darkcard', 'text-zinc-600', 'dark:text-zinc-400');
+
+                    renderStack(btn.getAttribute('data-filter'));
+                });
+            });
+        }
+
+        function openDetailModal(key) {
+            const data = DETAILS_DATA[key];
+            if (!data) return;
+
+            document.getElementById('modal-badge').textContent = data.badge;
+            document.getElementById('modal-title').textContent = data.title;
+            document.getElementById('modal-subtitle').textContent = data.subtitle;
+            document.getElementById('modal-list').innerHTML = data.items.map(item => `
+                <li class="flex items-start gap-2.5">
+                    <span class="text-electric font-bold mt-0.5">▹</span>
+                    <span>${item}</span>
+                </li>
+            `).join('');
+
+            const modal = document.getElementById('detail-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+            lucide.createIcons();
+        }
+
+        function closeDetailModal() {
+            const modal = document.getElementById('detail-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        document.getElementById('detail-modal').addEventListener('click', (e) => {
+            if (e.target.id === 'detail-modal') closeDetailModal();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeDetailModal();
+        });
+
+        function copyText(value, label) {
+            const tempInput = document.createElement('input');
+            tempInput.value = value;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast(`${label} copiado: ${value}`);
+            } catch (err) {
+                showToast(`${label}: ${value}`);
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        function showToast(message) {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            toast.className = 'pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-xl bg-zinc-900 dark:bg-zinc-800 border border-electric/40 text-white text-xs font-mono shadow-xl transition-all duration-300 transform translate-y-2 opacity-0';
+            toast.innerHTML = `
+                <span class="w-2 h-2 rounded-full bg-sportgreen"></span>
+                <span>${message}</span>
+            `;
+            container.appendChild(toast);
+
+            requestAnimationFrame(() => {
+                toast.classList.remove('translate-y-2', 'opacity-0');
+            });
+
+            setTimeout(() => {
+                toast.classList.add('translate-y-2', 'opacity-0');
+                setTimeout(() => toast.remove(), 300);
+            }, 3200);
+        }
+
+        function setupThemeToggle() {
+            const toggleBtn = document.getElementById('theme-toggle');
+            const html = document.documentElement;
+
+            toggleBtn.addEventListener('click', () => {
+                html.classList.toggle('dark');
+                const isDark = html.classList.contains('dark');
+                showToast(isDark ? 'Modo Oscuro activado' : 'Modo Claro activado');
+            });
+        }
+
+        function setupMobileMenu() {
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+            });
+
+            document.querySelectorAll('.mobile-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    menu.classList.add('hidden');
+                });
+            });
+        }
+
+        function setupScrollReveal() {
+            const reveals = document.querySelectorAll('.reveal');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            reveals.forEach(el => observer.observe(el));
+        }
+    </script>
+</body>
+</html>
